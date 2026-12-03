@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/Malanje.unity
+    guid: 88bdc9da0b4e31f4ebc3741f4b1c6042
+  - enabled: 1
     path: Assets/Scenes/Puzzle.unity
     guid: b5f8bf3878640b547a8b10973fffebbe
   - enabled: 1

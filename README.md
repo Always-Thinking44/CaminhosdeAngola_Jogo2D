@@ -4,7 +4,7 @@ Jogo 2D em **Unity 6.4 (6000.4.4f1)** feito por uma equipa de 3 pessoas. O proje
 
 > **Regra de ouro (Corrida):** o jogador **não ataca**. Só corre, salta, desvia e esconde-se. Não existe botão de ataque e não deve ser adicionado.
 
-**Estado atual:** menu principal funcional e **fatia vertical jogável de Luanda** (protótipo). Os restantes caminhos e mini-jogos estão planeados e aparecem no menu como bloqueados ou "em breve".
+**Estado atual:** menu principal funcional e **fatias verticais jogáveis de Luanda e Malanje** (protótipos). Os restantes caminhos e mini-jogos estão planeados e aparecem no menu como bloqueados ou "em breve".
 
 ---
 
@@ -96,7 +96,7 @@ Cada província tem o seu cenário, a sua jogabilidade e os seus itens históric
 | Caminho | Estado | Notas |
 |---|---|---|
 | **Luanda** | Jogável (protótipo) | Marginal → BNA → Palácio de Ferro → Soldados Desconhecidos → Largo 1.º de Maio → FILDA |
-| **Malanje** | Bloqueado / por implementar | Pedras Negras de Pungo Andongo, a palanca negra gigante e as Quedas de Kalandula |
+| **Malanje** | Jogável (protótipo) | Pedras Negras de Pungo Andongo, a palanca negra gigante e as Quedas de Kalandula (3 itens históricos) |
 | **Huíla** | Bloqueado / por implementar | Província com mais paisagens (a confirmar pela equipa) |
 | **Sala da Memória** | Bloqueado / por implementar | Nível final; o GDD prevê um confronto final (boss), por definir |
 

@@ -22,6 +22,7 @@ namespace CaminhosDeAngola.Menu
     {
         [Header("Cenas")]
         [SerializeField] private string cenaLuanda = "SampleScene";
+        [SerializeField] private string cenaMalanje = "Malanje";
         [SerializeField] private string cenaHuila = "Huila";
 
         [Header("Nevoa de fundo")]
@@ -705,7 +706,10 @@ namespace CaminhosDeAngola.Menu
                 return;
             }
 
-            string cena = indice == 0 ? cenaLuanda : (indice == 2 ? cenaHuila : "");
+            string cena = indice == 0 ? cenaLuanda
+                : indice == 1 ? cenaMalanje
+                : indice == 2 ? cenaHuila
+                : "";
             if (string.IsNullOrEmpty(cena) || !Application.CanStreamedLevelBeLoaded(cena))
             {
                 Avisar(NomesNiveis[indice] + " ainda está em criação.");
