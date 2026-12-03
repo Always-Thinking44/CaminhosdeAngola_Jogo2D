@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 46453840}
   - component: {fileID: 46453839}
   - component: {fileID: 46453841}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: "gemini_ch\xE3o_06_0 (4)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -396,7 +396,7 @@ GameObject:
   - component: {fileID: 102929293}
   - component: {fileID: 102929292}
   - component: {fileID: 102929294}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: "chao_de_erva_transi\xE7ao_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -840,7 +840,7 @@ GameObject:
   - component: {fileID: 131889557}
   - component: {fileID: 131889556}
   - component: {fileID: 131889558}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: sei_ultima_peca_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1070,7 +1070,7 @@ GameObject:
   - component: {fileID: 136238919}
   - component: {fileID: 136238918}
   - component: {fileID: 136238920}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: "gemini_ch\xE3o_02 1_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2191,7 +2191,7 @@ GameObject:
   - component: {fileID: 478296536}
   - component: {fileID: 478296535}
   - component: {fileID: 478296538}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: "gemini_ch\xE3o_05_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3034,7 +3034,7 @@ GameObject:
   - component: {fileID: 542756340}
   - component: {fileID: 542756341}
   - component: {fileID: 542756342}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: "gemini_ch\xE3o_02 1_0 (1)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3301,7 +3301,7 @@ GameObject:
   - component: {fileID: 583676630}
   - component: {fileID: 583676629}
   - component: {fileID: 583676631}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: "gemini_ch\xE3o_04_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3439,7 +3439,7 @@ GameObject:
   - component: {fileID: 584491265}
   - component: {fileID: 584491264}
   - component: {fileID: 584491266}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: chao_de_erva_miolo_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6549,7 +6549,7 @@ GameObject:
   - component: {fileID: 1091060668}
   - component: {fileID: 1091060667}
   - component: {fileID: 1091060669}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: "gemini_ch\xE3o_06_0 (3)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6688,7 +6688,7 @@ GameObject:
   - component: {fileID: 1095805752}
   - component: {fileID: 1095805751}
   - component: {fileID: 1095805753}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: "gemini_ch\xE3o_06_0 (2)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7079,7 +7079,7 @@ GameObject:
   - component: {fileID: 1141797174}
   - component: {fileID: 1141797173}
   - component: {fileID: 1141797175}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: "gemini_ch\xE3o_06_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7372,7 +7372,7 @@ GameObject:
   - component: {fileID: 1185043929}
   - component: {fileID: 1185043928}
   - component: {fileID: 1185043930}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: chao_de_erva_miolo_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7849,7 +7849,7 @@ GameObject:
   - component: {fileID: 1254341649}
   - component: {fileID: 1254341650}
   - component: {fileID: 1254341652}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: chao_reto_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8702,7 +8702,7 @@ GameObject:
   - component: {fileID: 1379595903}
   - component: {fileID: 1379595902}
   - component: {fileID: 1379595904}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: chao_de_erva_miolo_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9301,7 +9301,7 @@ GameObject:
   - component: {fileID: 1495017167}
   - component: {fileID: 1495017166}
   - component: {fileID: 1495017168}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: "gemini_ch\xE3o_03_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10097,7 +10097,7 @@ GameObject:
   - component: {fileID: 1615638489}
   - component: {fileID: 1615638488}
   - component: {fileID: 1615638490}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: "gemini_ch\xE3o_06_0 (1)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10236,7 +10236,7 @@ GameObject:
   - component: {fileID: 1630813832}
   - component: {fileID: 1630813831}
   - component: {fileID: 1630813833}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Gemini_Generated_Image_fkeszlfkeszlfkes (2) (1)_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11406,7 +11406,7 @@ GameObject:
   - component: {fileID: 1913884775}
   - component: {fileID: 1913884776}
   - component: {fileID: 1913884778}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: chao_reto_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13266,7 +13266,7 @@ GameObject:
   - component: {fileID: 2113782418}
   - component: {fileID: 2113782419}
   - component: {fileID: 2113782421}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: chao_reto_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
