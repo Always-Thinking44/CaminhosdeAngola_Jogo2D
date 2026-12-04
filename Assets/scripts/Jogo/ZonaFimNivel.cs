@@ -83,27 +83,50 @@ namespace CaminhosDeAngola.Jogo
             GameObject pano = new GameObject("BANDEIRANGOOLA");
             pano.transform.SetParent(mastro.transform, false);
 
-            // A sprite pode ter o pivots no canto ou ao centro: alinhar sempre
-            // o topo do pano com o topo da haste e a borda esquerda com o mastro.
+            // Sprite.pivot vem em PIXELS, nao em 0..1. Normalizar pelo rect da
+            // sprite para que a bandeira fique no sitio certo tanto com pivot
+            // no canto como com pivot no centro.
             Vector2 tamanho = bandeira.bounds.size;
+            Vector2 rect = bandeira.rect.size;
+            float pivotX = rect.x > 0f ? bandeira.pivot.x / rect.x : 0f;
+            float pivotY = rect.y > 0f ? bandeira.pivot.y / rect.y : 0f;
             float escala = escalaBandeira;
+
             pano.transform.localPosition = new Vector3(
-                0.06f + bandeira.pivot.x * tamanho.x * escala,
-                alturaMastro - 0.15f - (1f - bandeira.pivot.y) * tamanho.y * escala,
+                0.06f + pivotX * tamanho.x * escala,
+                alturaMastro - 0.15f - (1f - pivotY) * tamanho.y * escala,
                 0f);
             pano.transform.localScale = Vector3.one * escala;
 
             SpriteRenderer panoRenderer = pano.AddComponent<SpriteRenderer>();
             panoRenderer.sprite = bandeira;
             panoRenderer.sortingOrder = ordemDesenho + 1;
+
+            Debug.Log(
+                $"ZonaFimNivel: mastro e BANDEIRANGOOLA criados em {mastro.transform.position} " +
+                $"(sprite '{bandeira.name}', pivot {bandeira.pivot}, tamanho {tamanho}).", this);
         }
 
         private static Sprite CarregarBandeira()
         {
-            // A imagem esta em modo Sprite multiplo, por isso LoadAll.
+            // A imagem esta em modo Sprite multiplo, por isso LoadAll primeiro.
             Sprite[] sprites = Resources.LoadAll<Sprite>(CaminhoBandeira);
             if (sprites != null && sprites.Length > 0) return sprites[0];
-            return Resources.Load<Sprite>(CaminhoBandeira);
+
+            Sprite simples = Resources.Load<Sprite>(CaminhoBandeira);
+            if (simples != null) return simples;
+
+            // Ultimo recurso: criar a sprite a partir da textura importada.
+            Texture2D textura = Resources.Load<Texture2D>(CaminhoBandeira);
+            if (textura == null) return null;
+
+            Sprite criada = UnityEngine.Sprite.Create(
+                textura,
+                new Rect(0f, 0f, textura.width, textura.height),
+                new Vector2(0f, 0f),
+                100f);
+            criada.name = "BANDEIRANGOOLA";
+            return criada;
         }
 
         /// <summary>Altura da superficie do chao (camada "Chao" abaixo da zona).</summary>

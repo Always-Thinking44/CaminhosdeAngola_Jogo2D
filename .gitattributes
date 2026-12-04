@@ -169,3 +169,7 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# A bandeira do mastro e muito pequena: guardar o PNG real no repo (sem LFS)
+# para que o Unity sempre encontre a sprite, mesmo sem git-lfs instalado.
+Assets/Resources/BANDEIRANGOOLA.png -filter -diff -merge -text -lfs
