@@ -42,6 +42,8 @@ namespace CaminhosDeAngola.Jogo
 
             if (gerenciador != null) gerenciador.DefinirCheckpoint(ponto);
 
+            Efeitos.GerenciadorEfeitos.Tocar(Efeitos.Efeito.Checkpoint, ponto);
+
             AoActivar();
             MostrarAviso();
         }

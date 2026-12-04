@@ -10,6 +10,8 @@ namespace CaminhosDeAngola.Jogo
     {
         protected override Sons.Som SomDeRecolha => Sons.Som.Pensador;
 
+        protected override Efeitos.Efeito EfeitoDeRecolha => Efeitos.Efeito.Pensador;
+
         protected override bool Recolher()
         {
             if (gerenciador == null)

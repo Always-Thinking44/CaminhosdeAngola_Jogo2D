@@ -5056,7 +5056,7 @@ MonoBehaviour:
   jogador: {fileID: 0}
   gerenciadorVidas: {fileID: 0}
   gerenciadorColectaveis: {fileID: 0}
-  velocidade: 4
+  velocidade: 3
   atrasoAoArrancar: 2
   distanciaInicial: 5
   distanciaReposicao: 10

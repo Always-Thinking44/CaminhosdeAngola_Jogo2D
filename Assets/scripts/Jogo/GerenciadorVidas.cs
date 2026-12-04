@@ -115,6 +115,7 @@ namespace CaminhosDeAngola.Jogo
             if (Invulneravel || semVidas) return;
 
             Vidas = Mathf.Max(0, Vidas - 1);
+            Efeitos.GerenciadorEfeitos.Tocar(Efeitos.Efeito.Dano, jogador.position);
             AtualizarHud();
 
             if (Vidas <= 0)
@@ -152,6 +153,7 @@ namespace CaminhosDeAngola.Jogo
             }
 
             fimInvulnerabilidade = Time.time + tempoInvulneravel;
+            Efeitos.GerenciadorEfeitos.Tocar(Efeitos.Efeito.Reaparecer, PontoRespawn);
 
             // Fazer a camara saltar para o respawn em vez de arrastar pelo nivel todo.
             if (cameraVirtual != null) cameraVirtual.PreviousStateIsValid = false;

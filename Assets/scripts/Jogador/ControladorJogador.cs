@@ -54,6 +54,9 @@ namespace CaminhosDeAngola.Jogador
         private bool noChao;
         private bool estaAgachado;
 
+        /// <summary>Verdadeiro quando o jogador esta no chao (usado pelos efeitos de particulas).</summary>
+        public bool NoChao => noChao;
+
         private Vector2 tamanhoDePe;
         private Vector2 centroDePe;
         private bool alturaAplicada;

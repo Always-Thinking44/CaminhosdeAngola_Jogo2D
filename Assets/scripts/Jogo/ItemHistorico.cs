@@ -17,6 +17,8 @@ namespace CaminhosDeAngola.Jogo
 
         protected override Sons.Som SomDeRecolha => Sons.Som.ItemHistorico;
 
+        protected override Efeitos.Efeito EfeitoDeRecolha => Efeitos.Efeito.ItemHistorico;
+
         protected override bool Recolher()
         {
             if (gerenciador == null)

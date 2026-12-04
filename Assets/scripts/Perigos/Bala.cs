@@ -51,7 +51,10 @@ namespace CaminhosDeAngola.Perigos
             corpo.MovePosition(posicao);
 
             if (Physics2D.OverlapBox(transform.position, tamanhoDeteccaoChao, 0f, camadasChao) != null)
+            {
+                Efeitos.GerenciadorEfeitos.Tocar(Efeitos.Efeito.ImpactoBala, transform.position);
                 Destroy(gameObject);
+            }
         }
 
         private void Update()

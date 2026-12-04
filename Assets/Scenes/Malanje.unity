@@ -139,7 +139,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &46453839
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -196,7 +196,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &46453840
 Transform:
   m_ObjectHideFlags: 0
@@ -206,7 +205,7 @@ Transform:
   m_GameObject: {fileID: 46453838}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 148.4, y: 2.5, z: 0}
+  m_LocalPosition: {x: 148.4, y: 0.76, z: 0}
   m_LocalScale: {x: 0.82522, y: 0.85184, z: 1.0648}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -277,7 +276,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &79935530
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -334,7 +333,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &79935531
 Transform:
   m_ObjectHideFlags: 0
@@ -405,7 +403,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &102929292
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -462,7 +460,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &102929293
 Transform:
   m_ObjectHideFlags: 0
@@ -627,7 +624,7 @@ Transform:
   m_GameObject: {fileID: 111496977}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 89.7, y: 1.1, z: -10}
+  m_LocalPosition: {x: 3.6999996, y: 1.1, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -771,7 +768,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &124788471
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -828,7 +825,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &131889555
 GameObject:
   m_ObjectHideFlags: 0
@@ -849,7 +845,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &131889556
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -906,7 +902,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &131889557
 Transform:
   m_ObjectHideFlags: 0
@@ -986,7 +981,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &135245103
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1043,7 +1038,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &135245104
 Transform:
   m_ObjectHideFlags: 0
@@ -1079,7 +1073,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &136238918
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1136,7 +1130,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &136238919
 Transform:
   m_ObjectHideFlags: 0
@@ -1294,7 +1287,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &147057185
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1351,7 +1344,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &189589355
 GameObject:
   m_ObjectHideFlags: 0
@@ -1481,7 +1473,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &264501876
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1538,7 +1530,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &283824949
 GameObject:
   m_ObjectHideFlags: 0
@@ -1558,7 +1549,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &283824950
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1615,7 +1606,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &283824951
 Transform:
   m_ObjectHideFlags: 0
@@ -1650,7 +1640,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &295503079
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1707,7 +1697,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &295503080
 Transform:
   m_ObjectHideFlags: 0
@@ -1742,7 +1731,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &356799435
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1799,7 +1788,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &356799436
 Transform:
   m_ObjectHideFlags: 0
@@ -1867,7 +1855,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &365268498
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1924,7 +1912,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &365268499
 Transform:
   m_ObjectHideFlags: 0
@@ -1959,7 +1946,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &387519160
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2016,7 +2003,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &387519161
 Transform:
   m_ObjectHideFlags: 0
@@ -2051,7 +2037,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &446313292
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2108,7 +2094,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &446313293
 Transform:
   m_ObjectHideFlags: 0
@@ -2222,7 +2207,7 @@ Animator:
   m_WriteDefaultValuesOnDisable: 0
 --- !u!212 &478296536
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2279,7 +2264,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &478296537
 Transform:
   m_ObjectHideFlags: 0
@@ -2360,7 +2344,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &483128521
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2417,7 +2401,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &483128522
 Transform:
   m_ObjectHideFlags: 0
@@ -2562,7 +2545,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &492906391
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2619,7 +2602,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &514212503
 GameObject:
   m_ObjectHideFlags: 0
@@ -2716,7 +2698,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &514212507
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2773,7 +2755,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -2906,7 +2887,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 89.7, y: 1.1, z: -10}
+  m_LocalPosition: {x: 3.6999996, y: 1.1, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3050,7 +3031,7 @@ Transform:
   m_GameObject: {fileID: 542756339}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 171.3, y: -3.73, z: 0}
+  m_LocalPosition: {x: 164.52, y: -3.73, z: 0}
   m_LocalScale: {x: 1, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3058,7 +3039,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &542756341
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3103,7 +3084,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2122215513327253668, guid: ff3e35ad4dce0004aad3b4d6451b4c80, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3115,7 +3096,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!61 &542756342
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3217,7 +3197,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &559742988
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3274,7 +3254,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &559742989
 Transform:
   m_ObjectHideFlags: 0
@@ -3310,7 +3289,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &583676629
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3367,7 +3346,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &583676630
 Transform:
   m_ObjectHideFlags: 0
@@ -3448,7 +3426,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &584491264
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3505,7 +3483,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &584491265
 Transform:
   m_ObjectHideFlags: 0
@@ -3628,19 +3605,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ComponentVersion: 4
+  m_ComponentVersion: 2
   m_LightType: 4
   m_BlendStyleIndex: 0
-  m_Light2DProvider:
-    rid: -2
-  m_SelectionSources:
-    rid: 8070098208253018194
   m_FalloffIntensity: 0.5
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000i
+  m_ApplyToSortingLayers: 00000000
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -3655,9 +3628,6 @@ MonoBehaviour:
   m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
-  m_RenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
   m_LocalBounds:
     m_Center: {x: 0, y: -0.00000011920929, z: 0}
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
@@ -3675,23 +3645,6 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
-  references:
-    version: 2
-    RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
-    - rid: 8070098208253018194
-      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_SelectedHashCode: 4
-        m_SelectedSource:
-          rid: -2
-        m_Provider2DCache:
-          rid: 8070098208253018195
-    - rid: 8070098208253018195
-      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_Cache: []
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -3803,7 +3756,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &632441764
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3860,7 +3813,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &640352637
 GameObject:
   m_ObjectHideFlags: 0
@@ -3934,7 +3886,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &654984586
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3991,7 +3943,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &654984587
 Transform:
   m_ObjectHideFlags: 0
@@ -4026,7 +3977,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &663402148
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4083,7 +4034,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &663402149
 Transform:
   m_ObjectHideFlags: 0
@@ -4118,7 +4068,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &666195432
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4175,7 +4125,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &666195433
 Transform:
   m_ObjectHideFlags: 0
@@ -4277,7 +4226,7 @@ Transform:
   m_GameObject: {fileID: 677830578}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 173, y: 1, z: 0}
+  m_LocalPosition: {x: 166.37, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4302,7 +4251,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &680069105
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4359,7 +4308,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &680069106
 Transform:
   m_ObjectHideFlags: 0
@@ -4394,7 +4342,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &702465429
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4451,7 +4399,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &702465430
 Transform:
   m_ObjectHideFlags: 0
@@ -4486,7 +4433,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &732602901
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4543,7 +4490,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &732602902
 Transform:
   m_ObjectHideFlags: 0
@@ -4578,7 +4524,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &742127289
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4635,7 +4581,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &742127290
 Transform:
   m_ObjectHideFlags: 0
@@ -4747,7 +4692,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &746558916
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4804,7 +4749,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &759500829
 GameObject:
   m_ObjectHideFlags: 0
@@ -4824,7 +4768,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &759500830
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4881,7 +4825,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &759500831
 Transform:
   m_ObjectHideFlags: 0
@@ -5009,7 +4952,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &819030345
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5066,7 +5009,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &819030346
 Transform:
   m_ObjectHideFlags: 0
@@ -5101,7 +5043,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &874899880
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5158,7 +5100,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &874899881
 Transform:
   m_ObjectHideFlags: 0
@@ -5205,7 +5146,7 @@ Transform:
   m_GameObject: {fileID: 931316935}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 89.7, y: 0.5, z: 0}
+  m_LocalPosition: {x: 3.7, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5286,7 +5227,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &931316939
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5343,7 +5284,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!114 &931316940
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5431,7 +5371,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &936508849
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5488,7 +5428,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &936508850
 Transform:
   m_ObjectHideFlags: 0
@@ -5523,7 +5462,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &989436683
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5580,7 +5519,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &989436684
 Transform:
   m_ObjectHideFlags: 0
@@ -5624,7 +5562,7 @@ Transform:
   m_GameObject: {fileID: 994003990}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 175, y: -1.3, z: 0}
+  m_LocalPosition: {x: 168.83, y: -1.3, z: 0}
   m_LocalScale: {x: 0.2, y: 0.2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5691,7 +5629,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &994003994
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -5748,7 +5686,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1002987847
 GameObject:
   m_ObjectHideFlags: 0
@@ -5818,8 +5755,6 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
-  m_MaxWidth: -1
-  m_MaxHeight: -1
 --- !u!222 &1002987850
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6026,7 +5961,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1035060991
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -6083,7 +6018,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1057615765
 GameObject:
   m_ObjectHideFlags: 0
@@ -6234,7 +6168,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1062213389
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -6291,7 +6225,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1067141381
 GameObject:
   m_ObjectHideFlags: 0
@@ -6388,7 +6321,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1067141385
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -6445,7 +6378,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1071848884
 GameObject:
   m_ObjectHideFlags: 0
@@ -6465,7 +6397,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1071848885
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -6522,7 +6454,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1071848886
 Transform:
   m_ObjectHideFlags: 0
@@ -6558,7 +6489,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1091060667
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -6615,7 +6546,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1091060668
 Transform:
   m_ObjectHideFlags: 0
@@ -6625,7 +6555,7 @@ Transform:
   m_GameObject: {fileID: 1091060666}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 156.82, y: 0.15556, z: 0}
+  m_LocalPosition: {x: 156.06, y: 0.15556, z: 0}
   m_LocalScale: {x: 0.82522, y: 0.85184, z: 1.0648}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6697,7 +6627,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1095805751
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -6754,7 +6684,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1095805752
 Transform:
   m_ObjectHideFlags: 0
@@ -6764,7 +6693,7 @@ Transform:
   m_GameObject: {fileID: 1095805750}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 129, y: -0.2, z: 0}
+  m_LocalPosition: {x: 128.29, y: -1.34, z: 0}
   m_LocalScale: {x: 0.82522, y: 0.85184, z: 1.0648}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6885,8 +6814,6 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
-  m_MaxWidth: -1
-  m_MaxHeight: -1
 --- !u!222 &1131714826
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -7010,7 +6937,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1134190038
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7067,7 +6994,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1141797172
 GameObject:
   m_ObjectHideFlags: 0
@@ -7088,7 +7014,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1141797173
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7145,7 +7071,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1141797174
 Transform:
   m_ObjectHideFlags: 0
@@ -7155,7 +7080,7 @@ Transform:
   m_GameObject: {fileID: 1141797172}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 136.3, y: -4.4, z: 0}
+  m_LocalPosition: {x: 135.61, y: -3.05, z: 0}
   m_LocalScale: {x: 0.82522, y: 0.85184, z: 1.0648}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7303,7 +7228,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1178032473
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7360,7 +7285,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1185043927
 GameObject:
   m_ObjectHideFlags: 0
@@ -7381,7 +7305,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1185043928
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7438,7 +7362,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1185043929
 Transform:
   m_ObjectHideFlags: 0
@@ -7596,7 +7519,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1202025553
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7653,7 +7576,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1220824665
 GameObject:
   m_ObjectHideFlags: 0
@@ -7673,7 +7595,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1220824666
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7730,7 +7652,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1220824667
 Transform:
   m_ObjectHideFlags: 0
@@ -7765,7 +7686,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1235811130
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7822,7 +7743,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1235811131
 Transform:
   m_ObjectHideFlags: 0
@@ -7873,7 +7793,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1254341650
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7930,7 +7850,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!61 &1254341652
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -8107,7 +8026,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1297595875
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -8164,7 +8083,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1297595876
 Transform:
   m_ObjectHideFlags: 0
@@ -8199,7 +8117,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1304342165
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -8256,7 +8174,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1304342166
 Transform:
   m_ObjectHideFlags: 0
@@ -8330,8 +8247,6 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
-  m_MaxWidth: -1
-  m_MaxHeight: -1
 --- !u!222 &1317410745
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -8390,7 +8305,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1320308627
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -8447,7 +8362,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1320308628
 Transform:
   m_ObjectHideFlags: 0
@@ -8572,7 +8486,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1342856497
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -8629,7 +8543,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1371809581
 GameObject:
   m_ObjectHideFlags: 0
@@ -8711,7 +8624,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1379595902
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -8768,7 +8681,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1379595903
 Transform:
   m_ObjectHideFlags: 0
@@ -8849,7 +8761,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1381147122
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -8906,7 +8818,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1381147123
 Transform:
   m_ObjectHideFlags: 0
@@ -8956,7 +8867,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1413568674
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9013,7 +8924,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1422437035
 GameObject:
   m_ObjectHideFlags: 0
@@ -9033,7 +8943,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1422437036
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9090,7 +9000,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1422437037
 Transform:
   m_ObjectHideFlags: 0
@@ -9125,7 +9034,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1430028849
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9182,7 +9091,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1430028850
 Transform:
   m_ObjectHideFlags: 0
@@ -9217,7 +9125,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1439639407
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9274,7 +9182,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1439639408
 Transform:
   m_ObjectHideFlags: 0
@@ -9310,7 +9217,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1495017166
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9367,7 +9274,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1495017167
 Transform:
   m_ObjectHideFlags: 0
@@ -9485,7 +9391,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1507841563
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9542,7 +9448,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1507841564
 Transform:
   m_ObjectHideFlags: 0
@@ -9636,7 +9541,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1533074095
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9693,7 +9598,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1533074096
 Transform:
   m_ObjectHideFlags: 0
@@ -9936,7 +9840,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1606647206
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9993,7 +9897,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1613768623
 GameObject:
   m_ObjectHideFlags: 0
@@ -10013,7 +9916,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1613768624
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10070,7 +9973,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1613768625
 Transform:
   m_ObjectHideFlags: 0
@@ -10106,7 +10008,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1615638488
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10163,7 +10065,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1615638489
 Transform:
   m_ObjectHideFlags: 0
@@ -10173,7 +10074,7 @@ Transform:
   m_GameObject: {fileID: 1615638487}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 142.21, y: -0.7, z: 0}
+  m_LocalPosition: {x: 142.21, y: -1.13, z: 0}
   m_LocalScale: {x: 0.82522, y: 0.85184, z: 1.0648}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10245,7 +10146,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1630813831
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10302,7 +10203,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1630813832
 Transform:
   m_ObjectHideFlags: 0
@@ -10458,7 +10358,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1669303771
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10515,7 +10415,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1669303772
 Transform:
   m_ObjectHideFlags: 0
@@ -10627,7 +10526,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1674494764
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10684,7 +10583,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1690242604
 GameObject:
   m_ObjectHideFlags: 0
@@ -10743,8 +10641,6 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
-  m_MaxWidth: -1
-  m_MaxHeight: -1
 --- !u!222 &1690242607
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10802,7 +10698,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1708429057
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10859,7 +10755,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1708429058
 Transform:
   m_ObjectHideFlags: 0
@@ -10938,7 +10833,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1720383132
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10995,7 +10890,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &1720383133
 Transform:
   m_ObjectHideFlags: 0
@@ -11183,7 +11077,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1821670734
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -11240,7 +11134,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1840284952
 GameObject:
   m_ObjectHideFlags: 0
@@ -11337,7 +11230,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1840284956
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -11394,7 +11287,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1913884774
 GameObject:
   m_ObjectHideFlags: 0
@@ -11430,7 +11322,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1913884776
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -11487,7 +11379,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!61 &1913884778
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11626,7 +11517,7 @@ Transform:
   m_GameObject: {fileID: 1919553876}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 173, y: -1.85, z: 0}
+  m_LocalPosition: {x: 166.37, y: -1.85, z: 0}
   m_LocalScale: {x: 0.09, y: 0.09, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11694,7 +11585,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1919553880
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -11751,7 +11642,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1931301598
 GameObject:
   m_ObjectHideFlags: 0
@@ -11848,7 +11738,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1931301602
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -11905,7 +11795,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &1955656796
 GameObject:
   m_ObjectHideFlags: 0
@@ -12002,7 +11891,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1955656800
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -12059,7 +11948,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &2006446696
 GameObject:
   m_ObjectHideFlags: 0
@@ -12360,7 +12248,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &2029177865
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -12417,7 +12305,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &2029777036
 GameObject:
   m_ObjectHideFlags: 0
@@ -12439,7 +12326,7 @@ GameObject:
   m_IsActive: 0
 --- !u!212 &2029777039
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -12496,7 +12383,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &2029777040
 Transform:
   m_ObjectHideFlags: 0
@@ -12690,7 +12576,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &2041998827
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -12747,7 +12633,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!4 &2041998828
 Transform:
   m_ObjectHideFlags: 0
@@ -12859,7 +12744,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &2073097003
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -12916,7 +12801,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &2090080978
 GameObject:
   m_ObjectHideFlags: 0
@@ -13013,7 +12897,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &2090080982
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -13070,7 +12954,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &2099339651
 GameObject:
   m_ObjectHideFlags: 0
@@ -13105,7 +12988,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2099339653
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -13162,7 +13045,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &2100075990
 GameObject:
   m_ObjectHideFlags: 0
@@ -13197,7 +13079,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2100075992
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -13254,7 +13136,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!1 &2113782417
 GameObject:
   m_ObjectHideFlags: 0
@@ -13290,7 +13171,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2113782419
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -13347,7 +13228,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!61 &2113782421
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13394,7 +13274,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 10.12, y: 1.7518611}
   m_EdgeRadius: 0
-
 --- !u!1 &920000000000000000
 GameObject:
   m_ObjectHideFlags: 0
@@ -13414,7 +13293,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000001
 Transform:
   m_ObjectHideFlags: 0
@@ -13431,7 +13309,6 @@ Transform:
   - {fileID: 920000000000000006}
   m_Father: {fileID: 1516114648}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!212 &920000000000000002
 SpriteRenderer:
   serializedVersion: 2
@@ -13491,7 +13368,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-
 --- !u!61 &920000000000000003
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13538,7 +13414,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.55, y: 0.55}
   m_EdgeRadius: 0
-
 --- !u!114 &920000000000000004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13554,7 +13429,6 @@ MonoBehaviour:
   gerenciador: {fileID: 1606222186}
   identificador: pedras_negras
   nomeExibicao: Pedras Negras de Pungo Andongo
-
 --- !u!1 &920000000000000005
 GameObject:
   m_ObjectHideFlags: 0
@@ -13573,7 +13447,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000006
 Transform:
   m_ObjectHideFlags: 0
@@ -13589,7 +13462,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000001}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!23 &920000000000000007
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -13639,7 +13511,6 @@ MeshRenderer:
   m_SortingOrder: 101
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
-
 --- !u!102 &920000000000000008
 TextMesh:
   serializedVersion: 3
@@ -13662,7 +13533,6 @@ TextMesh:
   m_Color:
     serializedVersion: 2
     rgba: 4288279295
-
 --- !u!1 &920000000000000009
 GameObject:
   m_ObjectHideFlags: 0
@@ -13682,7 +13552,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000010
 Transform:
   m_ObjectHideFlags: 0
@@ -13699,7 +13568,6 @@ Transform:
   - {fileID: 920000000000000015}
   m_Father: {fileID: 1516114648}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!212 &920000000000000011
 SpriteRenderer:
   serializedVersion: 2
@@ -13759,7 +13627,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-
 --- !u!61 &920000000000000012
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13806,7 +13673,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.55, y: 0.55}
   m_EdgeRadius: 0
-
 --- !u!114 &920000000000000013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13822,7 +13688,6 @@ MonoBehaviour:
   gerenciador: {fileID: 1606222186}
   identificador: palanca
   nomeExibicao: Palanca Negra Gigante
-
 --- !u!1 &920000000000000014
 GameObject:
   m_ObjectHideFlags: 0
@@ -13841,7 +13706,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000015
 Transform:
   m_ObjectHideFlags: 0
@@ -13857,7 +13721,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000010}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!23 &920000000000000016
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -13907,7 +13770,6 @@ MeshRenderer:
   m_SortingOrder: 101
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
-
 --- !u!102 &920000000000000017
 TextMesh:
   serializedVersion: 3
@@ -13930,7 +13792,6 @@ TextMesh:
   m_Color:
     serializedVersion: 2
     rgba: 4288279295
-
 --- !u!1 &920000000000000018
 GameObject:
   m_ObjectHideFlags: 0
@@ -13950,7 +13811,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000019
 Transform:
   m_ObjectHideFlags: 0
@@ -13967,7 +13827,6 @@ Transform:
   - {fileID: 920000000000000024}
   m_Father: {fileID: 1516114648}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!212 &920000000000000020
 SpriteRenderer:
   serializedVersion: 2
@@ -14027,7 +13886,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-
 --- !u!61 &920000000000000021
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14074,7 +13932,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.55, y: 0.55}
   m_EdgeRadius: 0
-
 --- !u!114 &920000000000000022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14090,7 +13947,6 @@ MonoBehaviour:
   gerenciador: {fileID: 1606222186}
   identificador: kalandula
   nomeExibicao: Quedas de Kalandula
-
 --- !u!1 &920000000000000023
 GameObject:
   m_ObjectHideFlags: 0
@@ -14109,7 +13965,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000024
 Transform:
   m_ObjectHideFlags: 0
@@ -14125,7 +13980,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000019}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!23 &920000000000000025
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -14175,7 +14029,6 @@ MeshRenderer:
   m_SortingOrder: 101
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
-
 --- !u!102 &920000000000000026
 TextMesh:
   serializedVersion: 3
@@ -14198,7 +14051,6 @@ TextMesh:
   m_Color:
     serializedVersion: 2
     rgba: 4288279295
-
 --- !u!1 &920000000000000027
 GameObject:
   m_ObjectHideFlags: 0
@@ -14217,7 +14069,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000028
 Transform:
   m_ObjectHideFlags: 0
@@ -14236,7 +14087,6 @@ Transform:
   - {fileID: 920000000000000038}
   m_Father: {fileID: 363037327}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!61 &920000000000000029
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14283,7 +14133,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3, y: 2}
   m_EdgeRadius: 0
-
 --- !u!114 &920000000000000030
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14304,7 +14153,6 @@ MonoBehaviour:
   accoes: {fileID: -944628639613478452, guid: 1418dd1444881444fae1f6f2ac8e300a, type: 3}
   textoDentro: Premir E
   loja: {fileID: 0}
-
 --- !u!1 &920000000000000031
 GameObject:
   m_ObjectHideFlags: 0
@@ -14321,7 +14169,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000032
 Transform:
   m_ObjectHideFlags: 0
@@ -14337,7 +14184,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000028}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!1 &920000000000000033
 GameObject:
   m_ObjectHideFlags: 0
@@ -14356,7 +14202,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
-
 --- !u!4 &920000000000000034
 Transform:
   m_ObjectHideFlags: 0
@@ -14372,7 +14217,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000028}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!23 &920000000000000035
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -14422,7 +14266,6 @@ MeshRenderer:
   m_SortingOrder: 62
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
-
 --- !u!102 &920000000000000036
 TextMesh:
   serializedVersion: 3
@@ -14445,7 +14288,6 @@ TextMesh:
   m_Color:
     serializedVersion: 2
     rgba: 4284084991
-
 --- !u!1 &920000000000000037
 GameObject:
   m_ObjectHideFlags: 0
@@ -14463,7 +14305,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000038
 Transform:
   m_ObjectHideFlags: 0
@@ -14479,7 +14320,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000028}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!212 &920000000000000039
 SpriteRenderer:
   serializedVersion: 2
@@ -14539,7 +14379,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-
 --- !u!1 &920000000000000040
 GameObject:
   m_ObjectHideFlags: 0
@@ -14558,7 +14397,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000041
 Transform:
   m_ObjectHideFlags: 0
@@ -14577,7 +14415,6 @@ Transform:
   - {fileID: 920000000000000051}
   m_Father: {fileID: 363037327}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!61 &920000000000000042
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14624,7 +14461,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3, y: 2}
   m_EdgeRadius: 0
-
 --- !u!114 &920000000000000043
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14645,7 +14481,6 @@ MonoBehaviour:
   accoes: {fileID: -944628639613478452, guid: 1418dd1444881444fae1f6f2ac8e300a, type: 3}
   textoDentro: Premir E
   loja: {fileID: 0}
-
 --- !u!1 &920000000000000044
 GameObject:
   m_ObjectHideFlags: 0
@@ -14662,7 +14497,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000045
 Transform:
   m_ObjectHideFlags: 0
@@ -14678,7 +14512,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000041}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!1 &920000000000000046
 GameObject:
   m_ObjectHideFlags: 0
@@ -14697,7 +14530,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
-
 --- !u!4 &920000000000000047
 Transform:
   m_ObjectHideFlags: 0
@@ -14713,7 +14545,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000041}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!23 &920000000000000048
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -14763,7 +14594,6 @@ MeshRenderer:
   m_SortingOrder: 62
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
-
 --- !u!102 &920000000000000049
 TextMesh:
   serializedVersion: 3
@@ -14786,7 +14616,6 @@ TextMesh:
   m_Color:
     serializedVersion: 2
     rgba: 4284084991
-
 --- !u!1 &920000000000000050
 GameObject:
   m_ObjectHideFlags: 0
@@ -14804,7 +14633,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-
 --- !u!4 &920000000000000051
 Transform:
   m_ObjectHideFlags: 0
@@ -14820,7 +14648,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 920000000000000041}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-
 --- !u!212 &920000000000000052
 SpriteRenderer:
   serializedVersion: 2
@@ -14880,7 +14707,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

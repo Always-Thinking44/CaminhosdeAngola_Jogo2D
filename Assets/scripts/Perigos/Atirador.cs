@@ -118,6 +118,8 @@ namespace CaminhosDeAngola.Perigos
             bool paraEsquerda = jogador.position.x < transform.position.x;
             Bala bala = Instantiate(prefabBala, pontoDisparo.position, Quaternion.identity);
             bala.Iniciar(paraEsquerda ? -1f : 1f, velocidadeBala, tempoVidaBala);
+
+            Efeitos.GerenciadorEfeitos.Tocar(Efeitos.Efeito.Disparo, pontoDisparo.position, 1f, paraEsquerda ? -1f : 1f);
         }
 
         private void OnDrawGizmosSelected()

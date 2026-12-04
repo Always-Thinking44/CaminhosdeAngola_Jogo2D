@@ -27,6 +27,7 @@ namespace CaminhosDeAngola.Jogo
             if (!Recolher()) return;
 
             Sons.GerenciadorAudio.Tocar(SomDeRecolha);
+            Efeitos.GerenciadorEfeitos.Tocar(EfeitoDeRecolha, transform.position);
 
             Destroy(gameObject);
         }
@@ -36,5 +37,8 @@ namespace CaminhosDeAngola.Jogo
 
         /// <summary>Som tocado quando o objecto e recolhido. Cada colectavel pode escolher o seu.</summary>
         protected virtual Sons.Som SomDeRecolha => Sons.Som.Zimbo;
+
+        /// <summary>Efeito de particulas tocado quando o objecto e recolhido.</summary>
+        protected virtual Efeitos.Efeito EfeitoDeRecolha => Efeitos.Efeito.Zimbo;
     }
 }
