@@ -24,6 +24,7 @@ namespace CaminhosDeAngola.Menu
         [SerializeField] private string cenaLuanda = "SampleScene";
         [SerializeField] private string cenaMalanje = "Malanje";
         [SerializeField] private string cenaHuila = "Huila";
+        [SerializeField] private string cenaMemoria = "SalaMemoria";
 
         [Header("Nevoa de fundo")]
         [SerializeField, Min(0f)] private float velocidadeNevoa = 28f;
@@ -406,7 +407,8 @@ namespace CaminhosDeAngola.Menu
             CriarCartao(fila, "corrida", "CORRIDA", "Foge do Esquecimento pelas províncias.", EstadoCartao.Aberto, "JOGAR",
                 () => MostrarPagina(SelecaoPersonagem.Todos.Length > 0 ? Pagina.Personagem : Pagina.Caminhos, false), false);
             CriarCartao(fila, "quiz", "QUIZ", "Testa o que sabes sobre Angola.", EstadoCartao.EmBreve, "EM BREVE", null, false);
-            CriarCartao(fila, "memoriaj", "MEMORIA", "Encontra os pares da nossa história.", EstadoCartao.EmBreve, "EM BREVE", null, false);
+            CriarCartao(fila, "memoriaj", "MEMORIA", "O último desafio. Boss final.", EstadoCartao.Aberto, "ENTRAR",
+                () => IrParaCena(cenaMemoria), false);
             CriarCartao(fila, "puzzle", "PUZZLE", "Monta as imagens do nosso património.", EstadoCartao.Aberto, "JOGAR",
                 () => IrParaCena("Puzzle"), false);
 
@@ -709,6 +711,7 @@ namespace CaminhosDeAngola.Menu
             string cena = indice == 0 ? cenaLuanda
                 : indice == 1 ? cenaMalanje
                 : indice == 2 ? cenaHuila
+                : indice == 3 ? cenaMemoria
                 : "";
             if (string.IsNullOrEmpty(cena) || !Application.CanStreamedLevelBeLoaded(cena))
             {

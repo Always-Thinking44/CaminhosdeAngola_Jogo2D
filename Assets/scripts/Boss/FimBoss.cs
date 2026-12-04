@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using CaminhosDeAngola.Jogo;
 
 namespace CaminhosDeAngola.Boss
 {
@@ -36,6 +37,7 @@ namespace CaminhosDeAngola.Boss
 
         private void AoDerrotar()
         {
+            ProgressoJogo.MarcarConcluido(3); // Indice da Sala da Memoria.
             StartCoroutine(Mostrar());
         }
 
