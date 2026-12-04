@@ -104,6 +104,9 @@ namespace CaminhosDeAngola.Interface
             RectTransform caixa = TemaPixel.CriarPainel(ecra, 760f, true);
             TemaPixel.CriarFaixa(caixa, titulo, TemaPixel.Creme);
 
+            // A bandeira marca o fim da jornada.
+            TemaPixel.CriarBandeiraAngola(caixa, 240f, 160f);
+
             TemaPixel.CriarTexto("Subtitulo", caixa, subtitulo, 32, TemaPixel.Creme);
             TemaPixel.CriarDivisor(caixa);
 

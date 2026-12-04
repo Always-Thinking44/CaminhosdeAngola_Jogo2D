@@ -2,6 +2,8 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+using CaminhosDeAngola.Interface;
 
 namespace CaminhosDeAngola.Boss
 {
@@ -42,8 +44,25 @@ namespace CaminhosDeAngola.Boss
         private IEnumerator Mostrar()
         {
             yield return new WaitForSeconds(atraso);
-            if (painel != null) painel.SetActive(true);
+            if (painel != null)
+            {
+                CriarBandeira();
+                painel.SetActive(true);
+            }
             aMostrar = true;
+        }
+
+        /// <summary>Bandeira de Angola no topo do painel, a marcar o fim do jogo.</summary>
+        private void CriarBandeira()
+        {
+            RectTransform raiz = painel.transform as RectTransform;
+            if (raiz == null || raiz.Find("BandeiraAngola") != null) return;
+
+            RectTransform linha = TemaPixel.CriarBandeiraAngola(raiz, 210f, 140f);
+            linha.anchorMin = linha.anchorMax = new Vector2(0.5f, 0.5f);
+            linha.pivot = new Vector2(0.5f, 0.5f);
+            linha.anchoredPosition = new Vector2(0f, 450f);
+            linha.sizeDelta = new Vector2(210f, 156f);
         }
 
         private void Update()
